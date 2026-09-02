@@ -5,10 +5,15 @@ Claude Code の設定を IAM のロールのように管理するローカルツ
 
 ```bash
 brew tap yut0takagi/tap
+brew trust --cask yut0takagi/tap/skillam
 brew install --cask skillam
 ```
 
 macOS Ventura 以降。Apple Silicon と Intel の両方に対応している。
+
+`brew trust` を省くと `Refusing to load cask ... from untrusted tap` で
+止まる。Homebrew は公式以外の tap の Cask を、明示的に信頼するまで
+読み込まない。
 
 ## このリポジトリの位置づけ
 
